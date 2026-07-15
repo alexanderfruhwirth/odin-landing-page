@@ -80,10 +80,13 @@ a {
   color: #f9faf8;
   background-color: #3882f6;
   font-weight: 700;
+  font-size: 18px;
   cursor: pointer;
   border: none;
-  padding: 8px 36px;
   border-radius: 8px;
+  width: 120px;
+  height: 35px;
+  flex-shrink: 0;
   align-self: flex-start;
 }
 
